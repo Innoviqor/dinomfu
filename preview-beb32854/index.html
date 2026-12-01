@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dino MFU · House DJ & Producer, Athens</title>
+<meta name="description" content="Official site of Dino MFU, New York-born, Athens-based house DJ and producer since 2005. Resident at Bolivar, Athens. Music, videos, live dates and bookings.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://dinomfu.com/">
+<meta property="og:title" content="Dino MFU · House DJ & Producer">
+<meta property="og:description" content="New York-born. Athens-made. House music since 2005.">
+<meta property="og:image" content="https://dinomfu.com/assets/dino-colour-seated.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"MusicGroup","name":"Dino MFU","url":"https://dinomfu.com/","genre":["House","Deep House","Soulful House"],"foundingLocation":{"@type":"Place","name":"Athens, Greece"},"sameAs":["https://www.instagram.com/dinomfu","https://open.spotify.com/artist/4V91yhFnYrVjpEoaRIDaiR","https://music.apple.com/us/artist/dino-mfu/543562260","https://www.beatport.com/artist/dino-mfu/291097","https://soundcloud.com/dinomfu","https://www.facebook.com/dinomfu"]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=DM+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: one fixed portrait on the right, a 12-col bento of frosted glass panels scrolls over it; the photo dims as you go deeper. */
+:root{
+  --petrol:#0f2a2e; --ink:#08191e; --glass:rgba(10,36,40,.62); --glass-strong:rgba(10,36,40,.86);
+  --wheat:#d7c29a; --stone:#ece9df; --muted:#a9bab5; --sienna:#b46b51; --line:rgba(236,233,223,.16);
+  --display:'Manrope','Arial Black',system-ui,sans-serif; --body:'DM Sans',system-ui,sans-serif; --mono:'DM Mono',ui-monospace,monospace;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--petrol);color:var(--stone);font:15px/1.65 var(--body);overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--wheat);outline-offset:3px}
+.wrap{max-width:1440px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+
+/* fixed stage */
+.stage{position:fixed;inset:0;z-index:-1;overflow:hidden}
+.stage img{position:absolute;right:0;top:0;height:100%;width:62%;object-fit:cover;object-position:50% 18%;filter:saturate(.75) contrast(1.05)}
+.stage::after{content:"";position:absolute;inset:0;background:
+  linear-gradient(90deg,var(--petrol) 0%,rgba(15,42,46,.94) 34%,rgba(15,42,46,.35) 60%,rgba(15,42,46,.15) 100%),
+  linear-gradient(0deg,rgba(8,25,30,.7),transparent 40%)}
+.stage .dim{position:absolute;inset:0;background:var(--ink);opacity:var(--dim,0);transition:opacity .2s linear}
+
+/* header */
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:60;background:rgba(8,25,30,.8)}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:rgba(8,25,30,.55);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;height:76px}
+.nav img{width:118px;display:block}
+.nav nav{display:flex;gap:28px}
+.nav nav a,.lbl,.btn{font:500 11px/1 var(--mono);letter-spacing:.16em;text-transform:uppercase}
+.nav nav a{color:rgba(236,233,223,.8)} .nav nav a:hover{color:var(--wheat)}
+.nav .right{display:flex;gap:10px;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:46px;padding:0 20px;border:1px solid var(--wheat);background:transparent;transition:background .2s,color .2s}
+.btn.solid{background:var(--wheat);color:var(--ink)}
+.btn:hover{background:var(--wheat);color:var(--ink)}
+.lang{min-height:46px;padding:0 12px;border:1px solid var(--line);background:none;font:500 10px var(--mono);letter-spacing:.12em}
+
+/* hero */
+.hero{min-height:min(760px,88svh);display:flex;flex-direction:column;justify-content:center;padding-block:64px 40px}
+.eyebrow{color:var(--wheat);font:500 11px var(--mono);letter-spacing:.22em;text-transform:uppercase;display:flex;align-items:center;gap:14px}
+.eyebrow::before{content:"";width:34px;height:1px;background:var(--wheat)}
+h1{margin:18px 0 18px;line-height:0}
+h1 img{display:block;width:clamp(280px,46vw,660px);height:auto;margin-left:-1.2%}
+.tag{font-size:clamp(19px,2vw,26px);max-width:520px;margin:0 0 30px;color:#d9ddd6;letter-spacing:-.01em}
+.tag em{font-style:normal;color:var(--wheat)}
+.ctas{display:flex;gap:12px;flex-wrap:wrap}
+
+/* bento */
+.bento{display:grid;align-items:start;grid-template-columns:repeat(12,minmax(0,1fr));gap:16px;padding-block:24px 80px}
+.card{grid-column:span 12;background:var(--glass);backdrop-filter:blur(22px) saturate(1.1);-webkit-backdrop-filter:blur(22px) saturate(1.1);border:1px solid var(--line);padding:clamp(20px,2.4vw,34px);min-width:0;position:relative;overflow:hidden;transition:border-color .3s,transform .3s}
+.card:hover{border-color:rgba(215,194,154,.45)}
+.head{display:flex;justify-content:space-between;gap:12px;color:var(--wheat)}
+.head span+span{color:var(--muted)}
+h2{font:700 clamp(26px,2.6vw,38px)/1.1 var(--display);letter-spacing:-.045em;margin:14px 0 10px;text-wrap:balance}
+.card p{margin:0;color:#c3cbc6;max-width:52ch}
+.c-videos{grid-column:span 7}.c-player{grid-column:span 5}
+.c-dates{grid-column:span 7}.c-story{grid-column:span 5}
+.c-book{grid-column:span 12;background:rgba(215,194,154,.94);color:var(--ink)}
+.c-book p{color:#3e504c}.c-book .head,.c-book .head span+span{color:#3e504c}
+.c-world{grid-column:span 12}
+
+/* videos */
+.vids{display:grid;grid-template-columns:2fr 1fr;grid-template-rows:1fr 1fr;gap:10px;margin-top:20px;aspect-ratio:16/8}
+.vid{position:relative;overflow:hidden;border:0;padding:0;background:#061416;text-align:left}
+.vid:first-child{grid-row:span 2}
+.vid img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;filter:grayscale(1) brightness(.62);transition:transform .6s,filter .4s}
+.vid:hover img{transform:scale(1.04);filter:grayscale(.3) brightness(.75)}
+.vid .t{position:absolute;left:14px;bottom:12px;font-weight:700;font-size:14px}
+.vid .d{position:absolute;right:12px;bottom:12px;font:500 11px var(--mono);color:#dcd}
+.play{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:52px;height:52px;border-radius:50%;border:1px solid rgba(255,255,255,.85);display:grid;place-items:center;font-size:15px;background:rgba(0,0,0,.25);transition:background .25s,color .25s}
+.vid:hover .play{background:var(--wheat);color:var(--ink)}
+.vid:not(:first-child) .play{width:38px;height:38px;font-size:11px}
+
+/* player */
+.cover{margin-top:20px;aspect-ratio:1.5;position:relative;background:radial-gradient(120% 90% at 85% 100%,var(--sienna),transparent 55%),linear-gradient(160deg,#1d4248,#0b2125);display:flex;flex-direction:column;justify-content:flex-end;padding:20px;overflow:hidden}
+.cover::before{content:"";position:absolute;right:-18%;top:-30%;width:78%;aspect-ratio:1;border-radius:50%;background:repeating-radial-gradient(circle,rgba(215,194,154,.14) 0 1px,transparent 1px 7px);animation:spin 18s linear infinite;animation-play-state:var(--spin,paused)}
+@keyframes spin{to{transform:rotate(360deg)}}
+.cover small{font:500 10px var(--mono);letter-spacing:.24em;color:var(--wheat);position:relative}
+.cover strong{font:800 clamp(34px,4vw,54px)/.95 var(--display);letter-spacing:-.06em;position:relative;margin-top:8px}
+.tracks{list-style:none;margin:14px 0 0;padding:0;border-top:1px solid var(--line)}
+.tracks li{display:grid;grid-template-columns:34px 1fr auto;gap:10px;align-items:center;padding:11px 0;border-bottom:1px solid var(--line);cursor:pointer}
+.tracks li:hover,.tracks li[aria-current]{color:var(--wheat)}
+.tracks .n{font:500 11px var(--mono);color:var(--muted)}
+.tracks .w{font-size:12px;color:var(--muted)}
+.bar{height:2px;background:var(--line);margin-top:16px;position:relative}
+.bar i{position:absolute;inset:0 auto 0 0;width:0;background:var(--wheat)}
+.links{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
+.links a{border:1px solid var(--line);padding:9px 12px;font:500 10px var(--mono);letter-spacing:.1em}
+.links a:hover{border-color:var(--wheat)}
+
+/* dates */
+.tabs{display:flex;gap:6px;margin-top:18px}
+.tabs button{background:none;border:1px solid var(--line);padding:8px 14px;font:500 10px var(--mono);letter-spacing:.14em;text-transform:uppercase}
+.tabs button[aria-selected=true]{background:var(--wheat);color:var(--ink);border-color:var(--wheat)}
+.dl{list-style:none;padding:0;margin:14px 0 0}
+.dl li{display:grid;grid-template-columns:92px 1fr auto;gap:14px;padding:14px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.dl b{font:500 12px var(--mono);letter-spacing:.08em;color:var(--wheat)}
+.dl span{font-weight:700}
+.dl em{font-style:normal;color:var(--muted);font-size:13px}
+.note{font:400 11px var(--mono);color:var(--muted);margin-top:12px;letter-spacing:.04em}
+
+/* story */
+.big{font:700 clamp(30px,3.4vw,46px)/1.05 var(--display);letter-spacing:-.05em;margin:16px 0 14px}
+.big em{font-style:normal;color:var(--wheat)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:26px;border-top:1px solid var(--line);padding-top:18px}
+.stats strong{display:block;font:800 30px var(--display);letter-spacing:-.05em}
+.stats small{font:500 10px var(--mono);letter-spacing:.12em;color:var(--muted);text-transform:uppercase}
+
+
+/* booking */
+.c-book h2{font-size:clamp(32px,3.6vw,50px)}
+.c-book .btn{border-color:var(--ink);background:var(--ink);color:var(--stone);margin-top:22px}
+.c-book .btn:hover{background:#1c4a4f}
+.mail{display:flex;align-items:center;gap:8px;margin-top:14px;font:500 12px var(--mono)}
+.mail button{background:none;border:1px solid #3e504c;padding:6px 10px;font:500 10px var(--mono)}
+
+/* world */
+.world{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:10px}
+.world a{padding:22px 24px 6px 0;border-top:1px solid var(--line)}
+.world a+a{padding-left:24px;border-left:1px solid var(--line)}
+.world h3{font:700 22px var(--display);letter-spacing:-.03em;margin:10px 0 6px}
+.world a:hover h3{color:var(--wheat)}
+
+footer{padding-block:40px 60px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;color:var(--muted);font:500 10px var(--mono);letter-spacing:.14em}
+
+dialog{border:1px solid var(--wheat);background:var(--petrol);color:var(--stone);padding:0;max-width:min(900px,calc(100vw - 24px));width:100%}
+dialog::backdrop{background:rgba(0,0,0,.72);backdrop-filter:blur(4px)}
+.dh{display:flex;justify-content:space-between;align-items:center;padding:14px 20px;border-bottom:1px solid var(--line)}
+.dh button{background:none;border:1px solid var(--line);padding:6px 12px;font:500 10px var(--mono)}
+.db{padding:20px}
+.ph{aspect-ratio:16/9;display:grid;place-items:center;background:#061416;font:500 11px var(--mono);letter-spacing:.2em;color:var(--wheat);text-align:center;padding:20px}
+
+#pre{position:fixed;inset:0;z-index:200;background:var(--petrol);display:grid;place-items:center;transition:opacity .7s,visibility .7s}#pre img{width:190px;animation:fade 1.2s ease-in-out infinite alternate}@keyframes fade{from{opacity:.3}}#pre.out{opacity:0;visibility:hidden}
+
+@media(max-width:980px){.nav nav{display:none}.c-videos,.c-player,.c-dates,.c-story,.c-book{grid-column:span 12}}
+@media(max-width:640px){
+  .stage img{width:100%;object-position:58% 10%;opacity:.7}
+  .stage::after{background:linear-gradient(180deg,rgba(15,42,46,.1) 0%,rgba(15,42,46,.55) 45%,var(--petrol) 85%)}
+  .hero{justify-content:flex-end;min-height:86svh}
+  .lang{display:none}
+  .vids{grid-template-columns:1fr;grid-template-rows:auto;aspect-ratio:auto}.vid{aspect-ratio:16/9}.vid:first-child{grid-row:auto}
+  .dl li{grid-template-columns:70px 1fr}.dl em{grid-column:2}
+  .world{grid-template-columns:1fr}.world a+a{padding-left:0;border-left:0}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div id="pre" aria-hidden="true"><img src="../assets/logo.svg" alt=""></div>
+<div class="stage" aria-hidden="true"><img src="../assets/dino-colour-seated.webp" alt=""><div class="dim" id="dim"></div></div>
+
+<header><div class="wrap nav">
+  <a href="#top" aria-label="Dino MFU home"><img src="../assets/logo.svg" alt="Dino MFU"></a>
+  <nav aria-label="Main"><a href="#watch">Videos</a><a href="#listen">Music</a><a href="#live">Dates</a><a href="#book">EPK</a></nav>
+  <div class="right"><button class="lang" id="lang">EN / GR</button><a class="btn solid" href="#book">Book Dino ↗</a></div>
+</div></header>
+
+<main id="top" class="wrap">
+  <section class="hero">
+    <div class="eyebrow" data-gr="Music for us · από το 2005">Music for us · Est. 2005</div>
+    <h1><img src="../assets/logo.svg" alt="Dino MFU" width="1760" height="984"></h1>
+    <p class="tag" data-gr="Γεννήθηκε στη Νέα Υόρκη. Μεγάλωσε στην Αθήνα. <em>House από το 2005.</em>">New York-born. Athens-made. <em>House music since 2005.</em></p>
+    <div class="ctas"><a class="btn solid" href="#watch" data-gr="Δες το τελευταίο set ▶">Watch latest set ▶</a><a class="btn" href="#book" data-gr="Booking / EPK →">Booking / EPK →</a></div>
+  </section>
+
+  <div class="bento">
+    <section class="card c-videos" id="watch">
+      <div class="head lbl"><span>Videos</span><span>Sets & studio</span></div>
+      <h2 data-gr="Το τελευταίο set, από κοντά.">Latest sets & studio.</h2>
+      <div class="vids">
+        <button class="vid" data-v="Live session · Bolivar, Athens"><img src="../assets/dino-bw-seated.webp" alt=""><span class="play">▶</span><span class="t">Live session · Athens</span><span class="d">58:21</span></button>
+        <button class="vid" data-v="On My Own · music video"><img src="../assets/dino-studio-standing.webp" alt=""><span class="play">▶</span><span class="t">On My Own</span></button>
+        <button class="vid" data-v="Inside the Masterclass Studio"><img src="../assets/dino-looking-down.webp" alt=""><span class="play">▶</span><span class="t">Inside the studio</span></button>
+      </div>
+    </section>
+
+    <section class="card c-player" id="listen">
+      <div class="head lbl"><span>Latest music</span><span>2026</span></div>
+      <div class="cover" id="cover"><small>DINO MFU × INÉS</small><strong>On My<br>Own</strong></div>
+      <ol class="tracks" id="tracks">
+        <li data-len="214"><span class="n">01</span><span>On My Own · Club Mix</span><span class="w">2026</span></li>
+        <li data-len="188"><span class="n">02</span><span>Wrong Night · w/ Claydee</span><span class="w">2026</span></li>
+        <li data-len="241"><span class="n">03</span><span>On Your Name · Soldo Remix</span><span class="w">2026</span></li>
+        <li data-len="195"><span class="n">04</span><span>You Keep Me Hangin On</span><span class="w">2025</span></li>
+      </ol>
+            <div class="links"><a href="https://open.spotify.com/artist/4V91yhFnYrVjpEoaRIDaiR" target="_blank" rel="noopener">Spotify ↗</a><a href="https://music.apple.com/us/artist/dino-mfu/543562260" target="_blank" rel="noopener">Apple ↗</a><a href="https://www.beatport.com/artist/dino-mfu/291097" target="_blank" rel="noopener">Beatport ↗</a></div>
+    </section>
+
+    <section class="card c-dates" id="live">
+      <div class="head lbl"><span>Live / dates</span><span>Bolivar · Mayans Thursdays</span></div>
+      <h2 data-gr="Ραντεβού στην πίστα.">Meet on the dancefloor.</h2>
+      <div class="tabs" role="tablist"><button role="tab" aria-selected="true" data-t="next">Upcoming</button><button role="tab" aria-selected="false" data-t="past">Summer 2026</button></div>
+      <ul class="dl" id="dl"></ul>
+      <p class="note" id="dnote"></p>
+    </section>
+
+    <section class="card c-story">
+      <div class="head lbl"><span>Story</span><span>NYC → Athens</span></div>
+      <p class="big">New York roots.<br><em>Athens soul.</em></p>
+      <p>From +Soda's floor in 1997 to ten years bringing Louie Vega to Greece, then residencies at Cavo Paradiso and Bolivar.</p>
+      <div class="stats"><div><strong>2005</strong><small>First set</small></div><div><strong>2008</strong><small>Cavo Paradiso</small></div><div><strong>2013</strong><small>Bolivar</small></div></div>
+    </section>
+
+    <section class="card c-book" id="book">
+      <div class="head lbl"><span>Booking / EPK</span><span>Clubs · festivals · private</span></div>
+      <h2>Bring Dino to your stage.</h2>
+      <p>EPK, press photos, bios in English and Greek, and booking enquiries.</p>
+      <a class="btn" href="mailto:dinomfu@gmail.com?subject=Booking%20%2F%20EPK%20request">Request EPK ↗</a>
+      <div class="mail"><span id="addr">dinomfu@gmail.com</span><button id="copy">Copy</button></div>
+    </section>
+
+    <section class="card c-world">
+      <div class="head lbl"><span>The Dino MFU world</span></div>
+      <div class="world">
+        <a href="https://www.youtube.com/user/zero10records" target="_blank" rel="noopener"><span class="lbl" style="color:var(--wheat)">Label</span><h3>Zero10 Records ↗</h3><p>Releases, remixes and the label catalogue.</p></a>
+        <a href="https://www.dj-sa.com/" target="_blank" rel="noopener"><span class="lbl" style="color:var(--wheat)">Academy</span><h3>DJSA, Glyfada ↗</h3><p>DJ and production courses in the Masterclass Studio.</p></a>
+        <a href="https://www.instagram.com/dinomfu" target="_blank" rel="noopener"><span class="lbl" style="color:var(--wheat)">Follow</span><h3>@dinomfu ↗</h3><p>Behind the booth, every week of the season.</p></a>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="wrap"><span>© Dino MFU · Music for us</span><span>dinomfu.com · dinomfu.gr</span><span><a href="https://www.instagram.com/dinomfu" target="_blank" rel="noopener">Instagram ↗</a></span></footer>
+
+<dialog id="dlg"><div class="dh"><span class="lbl" id="dlgT">Video</span><button id="dlgX">Close ✕</button></div><div class="db" id="dlgB"></div></dialog>
+
+
+<script>
+addEventListener('load',()=>setTimeout(()=>document.getElementById('pre').classList.add('out'),500));setTimeout(()=>document.getElementById('pre').classList.add('out'),2500);
+const dim=document.getElementById('dim');
+addEventListener('scroll',()=>{const h=document.documentElement;dim.style.opacity=Math.min(.55,h.scrollTop/(innerHeight*2.2))},{passive:true});
+
+const dates={
+  next:[['2027','Season opening','Bolivar Beach Bar · Athens'],['TBA','Mayans Thursdays','Bolivar · weekly'],['TBA','Mykonos dates','To be announced']],
+  past:[['22 AUG','Gordo + Dino MFU','Bolivar'],['20 AUG','David Morales + Dino MFU','Bolivar'],['04 JUL','James Hype + Dino MFU','Bolivar'],['02 JUL','THEMBA + Dino MFU','Bolivar'],['16 MAY','Rivo, support Dino MFU','Bolivar'],['09 MAY','Junior Pappa, Dino MFU','BOO! Athens']]
+};
+const dl=document.getElementById('dl'),dn=document.getElementById('dnote');
+function showDates(k){dl.innerHTML=dates[k].map(d=>`<li><b>${d[0]}</b><span>${d[1]}</span><em>${d[2]}</em></li>`).join('');dn.textContent=k==='next'?'2027 dates announced soon. Follow @dinomfu for news.':'Summer 2026 residency and guest nights.';document.querySelectorAll('.tabs button').forEach(b=>b.setAttribute('aria-selected',b.dataset.t===k))}
+document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>showDates(b.dataset.t));showDates('next');
+
+const SP='https://open.spotify.com/artist/4V91yhFnYrVjpEoaRIDaiR';document.querySelectorAll('#tracks li').forEach(li=>{li.tabIndex=0;li.title='Listen on Spotify';li.onclick=()=>window.open(SP,'_blank','noopener');li.onkeydown=e=>{if(e.key==='Enter')li.onclick()}});
+
+const dlg=document.getElementById('dlg'),T=document.getElementById('dlgT'),B=document.getElementById('dlgB');
+function open(t,html){T.textContent=t;B.innerHTML=html;dlg.showModal()}
+document.querySelectorAll('.vid').forEach(v=>v.onclick=()=>open(v.dataset.v,'<div class="ph">Video coming soon<br><br><a href="https://www.instagram.com/dinomfu" target="_blank" rel="noopener" style="border-bottom:1px solid">Watch the latest clips on Instagram ↗</a></div>'));
+document.getElementById('dlgX').onclick=()=>dlg.close();dlg.onclick=e=>{if(e.target===dlg)dlg.close()};
+document.getElementById('copy').onclick=async e=>{try{await navigator.clipboard.writeText('dinomfu@gmail.com');e.target.textContent='Copied'}catch{getSelection().selectAllChildren(document.getElementById('addr'))}};
+
+let gr=false;const L=document.getElementById('lang');
+document.querySelectorAll('[data-gr]').forEach(el=>el.dataset.en=el.innerHTML);
+L.onclick=()=>{gr=!gr;document.documentElement.lang=gr?'el':'en';document.querySelectorAll('[data-gr]').forEach(el=>el.innerHTML=el.dataset[gr?'gr':'en']);L.textContent=gr?'GR / EN':'EN / GR'};
+</script>
+</body>
+</html>
